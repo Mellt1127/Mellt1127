@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm Mellt! 💚
 
-<!--
-**Mellt1127/Mellt1127** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I create little worlds, browser games and electronics projects.
 
-Here are some ideas to get you started:
+🎮 Developing browser games
+🌌 Building Universe 1127
+🔌 Experimenting with ESP32
+🌱 Learning by creating
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My projects
+
+- Mellt Site
+- Adventures of Spark
+- Oceania
+- ESP32 Projects
+
+Something is always watching...
